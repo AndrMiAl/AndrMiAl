@@ -20,17 +20,18 @@
 
 - [**PageKeeper**](https://github.com/AndrMiAl/engineering-portfolio/blob/main/docs/pagekeeper.md) - браузерное расширение для сохранения веб-страниц в PDF и редактируемый Word;
 - [**Boberchik Infrastructure**](https://github.com/AndrMiAl/engineering-portfolio/blob/main/docs/boberchik-infrastructure.md) - Linux/nginx/systemd, deployment, backup/recovery и проверки безопасности;
-- [**Anime Factory**](https://github.com/AndrMiAl/engineering-portfolio/blob/main/docs/anime-factory.md) - Python/FFmpeg pipeline анализа, рендера и публикации коротких видео. Здесь он намеренно стоит последним среди рабочих проектов.
+- [**n8n**](https://github.com/AndrMiAl/engineering-portfolio/blob/main/docs/anime-factory.md) - Python/FFmpeg pipeline анализа, рендера и публикации коротких видео. Здесь он намеренно стоит последним среди рабочих проектов.
+
+## Учебные проекты
+
+- [**ml-neural-networks-labs**](https://github.com/AndrMiAl/ml-neural-networks-labs) - Jupyter Notebook по ML и нейронным сетям;
+- [**kotlin-practice**](https://github.com/AndrMiAl/kotlin-practice) - алгоритмы, коллекции, функции высшего порядка и ООП на Kotlin.
 
 ## Публичный код
 
 - [**tracker-api**](https://github.com/AndrMiAl/vacancy-tracker-api) - REST API для вакансий и воронки откликов: FastAPI, SQLite, Pytest, Docker, CI;
 - [**gos-exam-trainer**](https://github.com/AndrMiAl/gos-exam-trainer) - веб-тренажёр на Vue/TypeScript/Node.js с тестами и CI.
 
-## Учебные проекты
-
-- [**ml-neural-networks-labs**](https://github.com/AndrMiAl/ml-neural-networks-labs) - Jupyter Notebook по ML и нейронным сетям;
-- [**kotlin-practice**](https://github.com/AndrMiAl/kotlin-practice) - алгоритмы, коллекции, функции высшего порядка и ООП на Kotlin.
 
 ## Стек и инструменты
 
